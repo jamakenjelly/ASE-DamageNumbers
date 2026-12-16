@@ -1,0 +1,6 @@
+{
+  "FullName": "DamageNumbers",
+  "Description": "Floating damage text coloured per viewer - green for damage you caused, red for everyone else's. Split out of DamageAdjuster; carries only the damage text.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}
